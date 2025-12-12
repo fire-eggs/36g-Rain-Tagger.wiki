@@ -8,3 +8,12 @@ would be changed to:
 `<span class="pill ${className}">${tag.tag_name} <button data-id="${tag.tag_id}" type="button">x</button><button>y</button></span>`
 
 to add a second button ('y' being a placeholder above). The second button, if clicked, would change the pill state (somehow) to be a "NOT" variant. Once as a not variant, the same buttons are there but the second button changes it back to a regular search. It may make sense to have "NOT" tags be shown below regular search tags.
+
+The buttons can be distinguished using `data-category`, e.g.
+```html
+<span class="pill ${className}">${tag.tag_name} 
+<button data-id="${tag.tag_id}" data-category="and" type="button">x</button>
+<button data-id="${tag.tag_id}" data-category="andnot">y</button></span>
+```
+which the javascript code can references via `button.data.category`.
+
