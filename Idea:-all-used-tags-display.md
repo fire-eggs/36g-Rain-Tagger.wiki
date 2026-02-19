@@ -3,3 +3,4 @@ Another "explore" idea: a view showing ALL the tags which have been assigned to 
 * paged alphabetic
 * each tag is clickable -> search page
 * filterable on rating, probability
+* from other apps: show a representative image thumb
