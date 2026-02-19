@@ -1,4 +1,4 @@
-### Bugs / chores ###
+#### Bugs / chores ###
 - ~~No selection: disable selection-driven functions~~
 - ~~Init the MRA div on app start~~
 - ~~Gallery directory order is by database order, not alphabetic~~
@@ -22,7 +22,7 @@
 - why is resize of info pane performing text selection?
 - 'previous' page button not disabled if zero images match search
 
-### Selection checkbox ###
+#### Selection checkbox ###
 1. Latest ChatGpt
     1. on-hover behavior
     2. on-check adds to selection list
@@ -39,11 +39,13 @@
 7. How to dynamically change size of gallery thumbs? Modify img.result style?, how?
 
 #### Tag cloud
+
 #### Tag List
 1. LibrePhotos: all tags, with image
 2. Sort: alphabetic / frequency; asc / desc
 3. Filter: user-defined tags; general/sensitive/explicit/etc
 4. paging by alphabetic?
+
 #### SD Gallery / Zoph thoughts
 1. consider ideas from gallery view
     1. display tags w/image
@@ -52,10 +54,12 @@
     4. alphabetic paging
     5. sort: name/freq/sensitivity
 2. Random images
+
 #### Rating / Stars
 1. Latest ChatGpt
 2. Add to db
 3. When does user get to edit? Make sense to display w/each image?
+
 #### Edit / view an image
 1. Lightbox
 2. Sensitivity rating
@@ -64,6 +68,7 @@
 5. Favorite
 6. Metadata
     - Tags from EXIF: [IPTC:Keywords][XMP-DC:subject]
+
 #### Admin / tools
 1. run the tagger, with progress
 2. how to open image externally?
@@ -73,9 +78,11 @@
     - delete tag from all images
     - change sensitivity rating
 5. Periodic purge of MRA tags?
+
 #### Improved search
 1. AND NOT
 2. OR ?
+
 #### Big Ideas
 1. Albums
 2. Folders
@@ -92,6 +99,7 @@
     - Rotate / flip; crop / resize
 9. Image similarity
 10. Switch between different trees / databases
+
 #### Tag Editing
 1. Spelling
 2. Similarity
@@ -101,6 +109,7 @@
     - Artist
     - Custom
 4. Display probability for tag editing?
+
 #### Model control
 1. Tagging model
 2. Face model
