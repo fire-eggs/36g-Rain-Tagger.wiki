@@ -1,3 +1,5 @@
+Also consider [PyExifTool](https://pypi.org/project/PyExifTool/) 
+
 ```python
 from PIL import Image, ExifTags
 
