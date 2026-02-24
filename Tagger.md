@@ -9,6 +9,7 @@
 - ~~Use `os.path.exists` instead of `isfile`?~~
 - ~~innerHTML: use textContent or createElement?~~
 - ~~"Per page" alignment and spacing messed up thanks to progress bar~~
+- ~~'previous' page button not disabled if zero images match search~~
 - Lightbox: zoom, but not by mousewheel. zoom control. key.
 - Review TODOs in code
 - Tag display: alpha / freq toggle (esp. for list mode)
@@ -20,7 +21,9 @@
   - `reconcileOneDupe`: 70 lines
 - Apparently, `addEventListener` is preferred to `onclick`
 - why is resize of info pane performing text selection?
-- 'previous' page button not disabled if zero images match search
+- Scroll bar in metadata view is invisible / difficult to access
+- Consider Page Up / Down for page nav, not arrows
+- Info pane resize bar doesn't work when showing metadata view
 
 #### Selection checkbox ###
 1. Latest ChatGpt
@@ -35,8 +38,9 @@
 3. ~~Reconcile dupes: make it so keep/remove/etc buttons don't keep shifting position while navigating images~~
 4. Probability filter for selected image tags?
 5. Reconcile dupes will nuke files which are __actual dupes__
-6. Right/left arrow keys: next/prev page in gallery
+6. ~~Right/left arrow keys: next/prev page in gallery~~
 7. How to dynamically change size of gallery thumbs? Modify img.result style?, how?
+8. Lightbox view changes not quite as desired: "fill" seems not quite right?
 
 #### Tag cloud
 
@@ -66,8 +70,8 @@
 3. Tags
 4. Rating / Stars
 5. Favorite
-6. Metadata
-    - Tags from EXIF: [IPTC:Keywords][XMP-DC:subject]
+6. ~~Metadata~~
+    - Tags from EXIF: [IPTC:Keywords][XMP-DC:subject]?
 
 #### Admin / tools
 1. run the tagger, with progress
@@ -91,7 +95,7 @@
     - tag by folder
     - move among folders
 3. Face recognition
-4. Metadata
+4. ~~Metadata~~
 5. Timeline
 6. Location
 7. Create a docker image
