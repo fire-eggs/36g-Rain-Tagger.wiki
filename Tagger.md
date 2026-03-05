@@ -1,15 +1,4 @@
 #### Bugs / chores ###
-- ~~No selection: disable selection-driven functions~~
-- ~~Init the MRA div on app start~~
-- ~~Gallery directory order is by database order, not alphabetic~~
-- ~~Character tags are not shown w/their color in info pane when added from MRA or add-tag~~
-- ~~Need to update `init_tagging` in db.py to add the `mark` column?~~
-- ~~db init needs update for new tag types?~~
-- ~~Revisit "reconcile dupes auto del" using os.walk?~~
-- ~~Use `os.path.exists` instead of `isfile`?~~
-- ~~innerHTML: use textContent or createElement?~~
-- ~~"Per page" alignment and spacing messed up thanks to progress bar~~
-- ~~'previous' page button not disabled if zero images match search~~
 - Lightbox: zoom, but not by mousewheel. zoom control. key.
 - Review TODOs in code
 - Tag display: alpha / freq toggle (esp. for list mode)
@@ -20,7 +9,6 @@
   - `performExplore`: 60 lines
   - `reconcileOneDupe`: 70 lines
 - Apparently, `addEventListener` is preferred to `onclick`
-- why is resize of info pane performing text selection?
 - Scroll bar in metadata view is invisible / difficult to access
 - Consider Page Up / Down for page nav, not arrows
 - Info pane resize bar doesn't work when showing metadata view
@@ -35,14 +23,11 @@
 #### Misc
 1. Light theme / system theme / other themes
 2. "Similarly tagged images"
-3. ~~Reconcile dupes: make it so keep/remove/etc buttons don't keep shifting position while navigating images~~
-4. Probability filter for selected image tags?
-5. Reconcile dupes will nuke files which are __actual dupes__
-6. ~~Right/left arrow keys: next/prev page in gallery~~
-7. How to dynamically change size of gallery thumbs? Modify img.result style?, how?
-8. Lightbox view changes not quite as desired: "fill" seems not quite right?
-
-#### Tag cloud
+3. Probability filter for selected image tags?
+4. Reconcile dupes will nuke files which are __actual dupes__
+5. How to dynamically change size of gallery thumbs? Modify img.result style?, how?
+6. Tag cloud: font size controls?
+7. Tag cloud: improved performance [each cloud run takes ~2-3 seconds]
 
 #### Tag List
 1. LibrePhotos: all tags, with image
@@ -60,18 +45,20 @@
 2. Random images
 
 #### Rating / Stars
-1. Latest ChatGpt
+1. See ChatGpt project
 2. Add to db
 3. When does user get to edit? Make sense to display w/each image?
+4. Filter by stars
 
 #### Edit / view an image
 1. Lightbox
 2. Sensitivity rating
 3. Tags
-4. Rating / Stars
+4. Rating / Stars ; [XMP-XMP:Rating]?
 5. Favorite
 6. ~~Metadata~~
     - Tags from EXIF: [IPTC:Keywords][XMP-DC:subject]?
+    - Info from EXIF: [IPTC:caption-abstract][IFD0:Image Description]
 
 #### Admin / tools
 1. run the tagger, with progress
@@ -117,3 +104,21 @@
 #### Model control
 1. Tagging model
 2. Face model
+
+#### Completed
+- ~~No selection: disable selection-driven functions~~
+- ~~Init the MRA div on app start~~
+- ~~Gallery directory order is by database order, not alphabetic~~
+- ~~Character tags are not shown w/their color in info pane when added from MRA or add-tag~~
+- ~~Need to update `init_tagging` in db.py to add the `mark` column?~~
+- ~~db init needs update for new tag types?~~
+- ~~Revisit "reconcile dupes auto del" using os.walk?~~
+- ~~Use `os.path.exists` instead of `isfile`?~~
+- ~~innerHTML: use textContent or createElement?~~
+- ~~"Per page" alignment and spacing messed up thanks to progress bar~~
+- ~~'previous' page button not disabled if zero images match search~~
+- ~~why is resize of info pane performing text selection?~~
+- ~~Right/left arrow keys: next/prev page in gallery~~
+- ~~Reconcile dupes: make it so keep/remove/etc buttons don't keep shifting position while navigating images~~
+- ~~Lightbox view changes not quite as desired: "fill" seems not quite right?~~
+- ~~Tag cloud~~
