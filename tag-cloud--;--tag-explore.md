@@ -1,3 +1,13 @@
+- Idea: secondary tag explore
+    - What are the most popular tags for images tagged "foo", e.g. "cat"?
+    ```sql
+    select tag_name, count(image_id) as imgcount, tag_id from tags_for_images_prob60_v2
+    where general >= 0.5 and image_id in (select image_id from image_tag where tag_id=510 and prob >=0.6)
+    group by 1 order by imgcount  desc limit 26
+    ```
+    - "cat" is tag_id 510
+    - limit 26 because the first entry will be "cat"
+
 - tag cloud
 https://pypi.org/project/wordcloud/
 https://amueller.github.io/word_cloud/auto_examples/simple.html#sphx-glr-auto-examples-simple-py
