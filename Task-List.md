@@ -5,24 +5,23 @@
 - Refresh doesn't clear last searched tags?
 - Use HTML templates rather than dynamic HTML in js?
 - Functions too long: [revisit]
-  - `renderResults` : 92 lines
+  - `renderResults` : 87 lines
   - `performExplore`: 60 lines
-  - `reconcileOneDupe`: 70 lines
-- Apparently, `addEventListener` is preferred to `onclick`
+  - `reconcileOneDupe`: 82 lines
+  - `updateInfoPane`: 54 lines
+  - `performRandom` : 45 lines
 - Scroll bar in metadata view is invisible / difficult to access
 - Scroll bar collision / overlap
 - Consider Page Up / Down for page nav, not arrows
 - Info pane resize bar doesn't work when showing metadata view
 - Lightbox image pan
-- Clear select / select all copied to bottom
 - Scroll to top, esp. for list mode
 - Adding tag when editing an image doesn't go into the master tag list
-- larger hitbox to close lightbox [missing the hitbox does a prev-image]
 - Any update for Normalize.css?
-- Double-click to view in lightbox occasionally fails to update tag list
-
+- "Database is locked" exception handling
 
 #### Selection checkbox ###
+1. Double-click to view in lightbox occasionally fails to update tag list [double/single click collide. rework selection altogether.]
 1. checkbox select for multi / click for single? Who "wins"?
 2. See ChatGpt experiment
     1. on-hover behavior
@@ -43,6 +42,8 @@
 1. Explore generating thumbnails for view, rather than full image?
    1. Performance is noticeable across the network
 1. Means to force re-tagging an image?
+1. When removing searched tags from images, next/prev page logic 'skips' images
+   1. e.g. search for 'ranguage'. delete from image #25 in page of 25. go to next page. the first image on page 2 is actually "original" image #27; "original" image #26 is now part of page 1 due to the sql query logic.
 
 #### Tag List
 1. LibrePhotos: all tags, with image
@@ -83,13 +84,10 @@
 
 #### Admin / tools
 1. run the tagger, with progress
-2. how to open image externally?
+2. how to open image externally? [implemented, works only locally]
 3. generate XMP sidecar files
-4. Tag admin
-    - change 'type' of tag: character/artist/franchise
-    - delete tag from all images
-    - change sensitivity rating
-5. Periodic purge of MRA tags?
+4. Edit sensitivity rating for an image
+5. Need a periodic purge of MRA tags
 
 #### Improved search
 1. AND NOT
@@ -110,18 +108,17 @@
     1. Rotate / flip; crop / resize
 9. Image similarity
 10. Switch between different trees / databases
+11. Spell checking for tags
+12. Tag similarity using Damerau-Levenshtein Distance (?) Soundex?
 
 #### Tag Editing [in progress]
-1. Spelling
-2. Similarity
-   1. Similarity using Damerau-Levenshtein Distance?
-3. Display probability for tag editing?
+1. Layout issues
+   1. very long tag names wrap in tag list
+2. Web response handling, esp. "Creating existing tag" error
 4. Merge tags
-5. search by tag category?
+5. Filter by tag category
 6. In progress
    1. Show tag counts in table?
-   1. implement delete w/ confirm
-   1. very long tag names wrap in tag list
    1. pull categories from db
    1. sample image(s) for edit tag table rows?
       1. can images be fetched w/o filters?
@@ -132,7 +129,3 @@
 1. pull categories from db
 1. Category colors <-> db
    - generateTagPill - colors + backcolor
-
-#### Model control
-1. Tagging model
-2. Face model
