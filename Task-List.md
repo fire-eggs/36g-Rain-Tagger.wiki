@@ -1,3 +1,14 @@
+#### Tag Editing [in progress]
+1. Layout issues
+   1. very long tag names wrap in tag list
+   1. After edit/save, buttons are mis-aligned
+2. Merge tags
+3. Filter by tag category
+4. Show tag counts in table?
+1. pull categories from db
+1. sample image(s) for edit tag table rows?
+      1. can images be fetched w/o filters?
+
 #### Bugs / chores ###
 - Lightbox: zoom, but not by mousewheel. zoom control. key.
 - Review TODOs in code
@@ -5,7 +16,7 @@
 - Refresh doesn't clear last searched tags?
 - Use HTML templates rather than dynamic HTML in js?
 - Functions too long: [revisit]
-  - `renderResults` : 87 lines
+  - `renderResults` : 68 lines
   - `performExplore`: 60 lines
   - `reconcileOneDupe`: 82 lines
   - `updateInfoPane`: 54 lines
@@ -20,16 +31,8 @@
 - Any update for Normalize.css?
 - "Database is locked" exception handling
 
-#### Selection checkbox ###
-1. Double-click to view in lightbox occasionally fails to update tag list [double/single click collide. rework selection altogether.]
-1. checkbox select for multi / click for single? Who "wins"?
-2. See ChatGpt experiment
-    1. on-hover behavior
-    2. on-check adds to selection list
-3. Support list view?
-
 #### Misc
-1. Light theme / system theme / other themes
+1. System theme / other themes
 2. "Similarly tagged images"
 3. Probability filter for selected image tags?
 4. Reconcile dupes will nuke files which are __actual dupes__
@@ -44,6 +47,22 @@
 1. Means to force re-tagging an image?
 1. When removing searched tags from images, next/prev page logic 'skips' images
    1. e.g. search for 'ranguage'. delete from image #25 in page of 25. go to next page. the first image on page 2 is actually "original" image #27; "original" image #26 is now part of page 1 due to the sql query logic.
+1. Random search has performance issues
+   1. search by tags - "no_humans" - 767 pages - "goto last" is instant
+   1. random - 1108 pages - "goto last" takes 10+ seconds
+1. Purge MRA tags
+1. Update tag counts periodically? On change?
+1. Web failure responses
+   1. rework all instances of `throw new Error()`? Each one is caught and logged to console immediately...
+1. Reconcile dupes: consider moving nav buttons to top
+1. Reconcile dupes: `highlightStringDiff` is massively wrong if tag differences are significant
+
+#### Tag Category Editing
+1. Add / edit category
+1. Implications of delete category?
+1. pull categories from db
+1. Category colors <-> db
+   - generateTagPill - colors + backcolor
 
 #### Tag List
 1. LibrePhotos: all tags, with image
@@ -110,22 +129,4 @@
 10. Switch between different trees / databases
 11. Spell checking for tags
 12. Tag similarity using Damerau-Levenshtein Distance (?) Soundex?
-
-#### Tag Editing [in progress]
-1. Layout issues
-   1. very long tag names wrap in tag list
-2. Web response handling, esp. "Creating existing tag" error
-4. Merge tags
-5. Filter by tag category
-6. In progress
-   1. Show tag counts in table?
-   1. pull categories from db
-   1. sample image(s) for edit tag table rows?
-      1. can images be fetched w/o filters?
-
-#### Tag Category Editing
-1. Add / edit category
-1. Implications of delete category?
-1. pull categories from db
-1. Category colors <-> db
-   - generateTagPill - colors + backcolor
+13. Stats - a la SD Gallery
