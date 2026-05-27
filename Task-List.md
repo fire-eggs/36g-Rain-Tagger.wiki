@@ -39,7 +39,6 @@
 5. Changeable thumb size - see + / - experiment
 6. Tag cloud: font size controls?
 7. Tag cloud: improved performance [each cloud run takes ~2-3 seconds]
-8. Secondary tag explore
 9. Random "state" is pretty large. Some other way? Store in db? How to reset?
    1. Consider to merely pass the seed?
 1. Explore generating thumbnails for view, rather than full image?
