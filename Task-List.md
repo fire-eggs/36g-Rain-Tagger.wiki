@@ -8,8 +8,13 @@
 1. pull categories from db
 1. sample image(s) for edit tag table rows?
       1. can images be fetched w/o filters?
+1. fetchAllTags issues? i.e. after tag category edit, change not reflected until restart web.py?
+1. New tags won't be visible in tag list because tag count is zero
 
 #### Bugs / chores ###
+- Cloud: add 'ignore sexiness' option
+- set_dir_tag utility needs to update tag count, esp. for new tags
+- set_dir_tag utility should deal with trailing slash in path
 - Lightbox: zoom, but not by mousewheel. zoom control. key.
 - Review TODOs in code
 - Tag display: alpha / freq toggle (esp. for list mode)
