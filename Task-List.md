@@ -13,8 +13,6 @@
 
 #### Bugs / chores ###
 - Cloud: add 'ignore sexiness' option
-- set_dir_tag utility needs to update tag count, esp. for new tags
-- set_dir_tag utility should deal with trailing slash in path
 - Lightbox: zoom, but not by mousewheel. zoom control. key.
 - Review TODOs in code
 - Tag display: alpha / freq toggle (esp. for list mode)
@@ -22,10 +20,9 @@
 - Use HTML templates rather than dynamic HTML in js?
 - Functions too long: [revisit]
   - `renderResults` : 68 lines
-  - `performExplore`: 60 lines
+  - `performExplore`: 43 lines
   - `reconcileOneDupe`: 82 lines
   - `updateInfoPane`: 54 lines
-  - `performRandom` : 45 lines
 - Scroll bar in metadata view is invisible / difficult to access
 - Scroll bar collision / overlap
 - Consider Page Up / Down for page nav, not arrows
