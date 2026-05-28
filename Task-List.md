@@ -51,7 +51,6 @@
 1. Random search has performance issues
    1. search by tags - "no_humans" - 767 pages - "goto last" is instant
    1. random - 1108 pages - "goto last" takes 10+ seconds
-1. Purge MRA tags
 1. Update tag counts periodically? On change?
 1. Web failure responses
    1. rework all instances of `throw new Error()`? Each one is caught and logged to console immediately...
