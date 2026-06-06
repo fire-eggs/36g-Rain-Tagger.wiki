@@ -13,13 +13,11 @@
 
 #### Bugs / chores ###
 - Cloud: add 'ignore sexiness' option
-- Lightbox: zoom, but not by mousewheel. zoom control. key.
 - Review TODOs in code
 - Tag display: alpha / freq toggle (esp. for list mode)
 - Refresh doesn't clear last searched tags?
 - Use HTML templates rather than dynamic HTML in js?
 - Functions too long: [revisit]
-  - `renderResults` : 68 lines
   - `performExplore`: 43 lines
   - `reconcileOneDupe`: 82 lines
   - `updateInfoPane`: 54 lines
@@ -27,7 +25,6 @@
 - Scroll bar collision / overlap
 - Consider Page Up / Down for page nav, not arrows
 - Info pane resize bar doesn't work when showing metadata view
-- Lightbox image pan
 - Scroll to top, esp. for list mode
 - Adding tag when editing an image doesn't go into the master tag list
 - Any update for Normalize.css?
@@ -103,7 +100,7 @@
 
 #### Admin / tools
 1. run the tagger, with progress
-2. how to open image externally? [implemented, works only locally]
+2. how to open image externally? [implemented, works only locally; no choice of destination]
 3. generate XMP sidecar files
 4. Edit sensitivity rating for an image
 5. Need a periodic purge of MRA tags
